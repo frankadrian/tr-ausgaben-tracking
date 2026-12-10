@@ -1,6 +1,7 @@
 # finanz-app
 
 Lokale, private App zur Analyse von Kontobewegungen (Phase 1: Trade Republic).
+**Einrichtung und Benutzung Schritt für Schritt: [SETUP.md](SETUP.md).**
 Plan und Architektur: [PRD.md](PRD.md).
 
 > **Hinweis:** Dies ist ein privates Hobbyprojekt und steht in keiner Verbindung zur
