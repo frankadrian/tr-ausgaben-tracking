@@ -1,0 +1,28 @@
+# Daten & Geheimnisse – nie committen
+*.db
+*.db-*
+*.sqlite
+fixtures/private/
+.env
+.env.*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Frontend
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+# macOS
+.DS_Store
+.alembic-autogen.db
+
+# Lokale Arbeitsdateien (Agent-Loop, Story-Status, Notizen) – privat
+PROMPT.md
+progress.txt
+prd.json
